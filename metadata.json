@@ -1,0 +1,6 @@
+{
+  "name": "Market Intelligence",
+  "description": "Real-time global market intelligence, interactive stock charts, indices, forex, crypto, and AI-powered market analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
